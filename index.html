@@ -1,23 +1,142 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Tarım Platformu</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tarım Platformu</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f7f2;
+  color: #26352a;
+}
+header {
+  background: #176b3a;
+  color: white;
+  padding: 22px 18px;
+  border-radius: 0 0 22px 22px;
+}
+.brand { font-size: 25px; font-weight: bold; }
+.subtitle { margin-top: 7px; font-size: 14px; }
+.container { padding: 18px; max-width: 850px; margin: auto; }
+h2 { font-size: 19px; margin: 22px 0 12px; }
+.weather {
+  background: #e2f2e5;
+  padding: 17px;
+  border-radius: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.weather strong { font-size: 18px; }
+.weather span { color: #47704e; font-size: 13px; }
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+.item {
+  background: white;
+  border-radius: 15px;
+  padding: 17px 12px;
+  min-height: 105px;
+  box-shadow: 0 2px 8px #0000000b;
+}
+.icon { font-size: 27px; }
+.item strong { display: block; margin-top: 9px; font-size: 14px; }
+.item p { font-size: 12px; color: #718075; margin-bottom: 0; }
+.info {
+  background: white;
+  padding: 17px;
+  border-radius: 15px;
+  margin-top: 12px;
+  line-height: 1.5;
+  font-size: 14px;
+}
+footer {
+  text-align: center;
+  color: #718075;
+  font-size: 12px;
+  padding: 25px;
+}
+</style>
 </head>
 <body>
-  <h1>Tarım Platformu</h1>
-  <p>Çiftçiler ve tarım firmaları için dijital tarım platformu.</p>
 
-  <h2>Platform Bölümleri</h2>
-  <ul>
-    <li>Hava Durumu</li>
-    <li>Güncel Tarım Fiyatları</li>
-    <li>Tarım Makinesi Pazarı</li>
-    <li>Makine Kiralama</li>
-    <li>Çiftçi Topluluğu</li>
-    <li>Üretici Firmalar</li>
-    <li>Kurum Duyuruları</li>
-  </ul>
+<header>
+  <div class="brand">🌱 Tarım Platformu</div>
+  <div class="subtitle">Çiftçinin dijital buluşma noktası</div>
+</header>
+
+<main class="container">
+
+  <h2>🌤️ Hava Durumu</h2>
+  <div class="weather">
+    <div>
+      <strong>Sakarya</strong><br>
+      <span>Güncel hava durumu verisi bekleniyor</span>
+    </div>
+    <div style="font-size:35px">🌤️</div>
+  </div>
+
+  <h2>📌 Platform Bölümleri</h2>
+  <div class="grid">
+    <div class="item">
+      <div class="icon">💰</div>
+      <strong>Güncel Ürün Fiyatları</strong>
+      <p>Fındık, buğday, mısır ve daha fazlası</p>
+    </div>
+    <div class="item">
+      <div class="icon">🚜</div>
+      <strong>Makine Pazarı</strong>
+      <p>Traktör ve tarım makineleri</p>
+    </div>
+    <div class="item">
+      <div class="icon">🛠️</div>
+      <strong>Makine Kiralama</strong>
+      <p>Makine bul ve hizmet ver</p>
+    </div>
+    <div class="item">
+      <div class="icon">👨‍🌾</div>
+      <strong>Çiftçi Topluluğu</strong>
+      <p>Bilgi paylaş ve sohbet et</p>
+    </div>
+    <div class="item">
+      <div class="icon">🌾</div>
+      <strong>Ürün ve Ekipman</strong>
+      <p>Alım satım ilanları</p>
+    </div>
+    <div class="item">
+      <div class="icon">🏭</div>
+      <strong>Üretici Firmalar</strong>
+      <p>Markalar ve ürün katalogları</p>
+    </div>
+    <div class="item">
+      <div class="icon">📢</div>
+      <strong>Kurum Duyuruları</strong>
+      <p>Destekler ve başvuru tarihleri</p>
+    </div>
+    <div class="item">
+      <div class="icon">📚</div>
+      <strong>Tarım Rehberi</strong>
+      <p>Üretim bilgileri ve öneriler</p>
+    </div>
+  </div>
+
+  <h2>📣 Duyurular</h2>
+  <div class="info">
+    <strong>Tarım Platformu yakında hizmetinizde!</strong>
+    <p>Çiftçiler, üreticiler, firmalar ve tarımsal kurumlar tek platformda buluşacak.</p>
+  </div>
+
+</main>
+
+<footer>
+  Tarım Platformu © 2026
+  <br>Çiftçinin yanında, üretimin merkezinde.
+</footer>
+
 </body>
 </html>
